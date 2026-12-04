@@ -234,13 +234,9 @@ Install Docker Engine or Docker Desktop with Compose. Use a disposable local lab
 
 - [🐍 Python](https://github.com/brunobraga66/python-learning-course)
 - [💜 C#](https://github.com/brunobraga66/csharp-learning-course)
-- [🦀 Rust](https://github.com/brunobraga66/rust-learning-course)
 - [🗃️ SQL](https://github.com/brunobraga66/sql-learning-course)
-- [🐘 PostgreSQL](https://github.com/brunobraga66/postgresql-learning-course)
 - [🏭 Structured Text](https://github.com/brunobraga66/structured-text-learning-course)
-- [🔌 C](https://github.com/brunobraga66/c-learning-course)
 - [🧠 Algorithms & Data Structures](https://github.com/brunobraga66/algorithms-and-data-structures-learning-course)
-- [⚙️ C++](https://github.com/brunobraga66/cpp-learning-course)
 - [🐧 Linux & Bash](https://github.com/brunobraga66/linux-bash-learning-course)
 - 🐳 Docker — **You are here**
 - [🌿 Git & GitHub](https://github.com/brunobraga66/git-learning-course)
